@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Für Laura ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(#fbcfe8,#fff1f2);
+  color:#333;
+  overflow-x:hidden;
+}
+.bg{
+  position:fixed;inset:0;pointer-events:none;opacity:.25;font-weight:bold;color:#ec4899;
+}
+.bg span{position:absolute}
+.container{
+  max-width:1100px;margin:auto;padding:20px;
+}
+.hero{
+  display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;min-height:100vh;
+}
+.card{
+  background:white;padding:20px;border-radius:25px;
+}
+img{width:100%;border-radius:20px}
+button{padding:15px 25px;border:none;border-radius:15px;font-size:18px;margin-top:15px;cursor:pointer}
+.pink{background:#ec4899;color:white}
+.section2{display:none;margin-top:40px;text-align:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="bg">
+<span style="top:20px;left:20px">🎀 солнышко</span>
+<span style="top:60px;right:40px">милая 💗</span>
+<span style="top:40%;left:10px">любимая</span>
+<span style="top:30%;right:20px">зайка 🎀</span>
+<span style="bottom:80px;left:30px">котёнок</span>
+<span style="bottom:40px;right:40px">моя радость 💖</span>
+<span style="top:120px;left:50%">🎀</span>
+<span style="bottom:120px;left:40%">💗</span>
+</div>
+
+<div class="container">
+
+<div class="hero">
+  <div class="card">
+    <img src="bild.jpg">
+  </div>
+
+  <div class="card">
+    <h1>Hey Laura 💕</h1>
+
+    <p><b>Das erste was mir aufgefallen ist waren deine Augen</b><br><i>Gözlerine aşık oldum</i></p>
+    <p><b>Das zweite war dein Lachen</b><br><i>Bir gülüşün yeterdi bana</i></p>
+    <p><b>Das dritte war deine Art</b><br><i>Sen yokken ne gece ne de gündüz</i></p>
+
+    <p style="color:#ec4899;font-weight:bold;font-size:22px">Я люблю тебя, милая 💗</p>
+
+    <button class="pink" onclick="showDate()">Weiter 💌</button>
+  </div>
+</div>
+
+<div id="date" class="card section2">
+  <h2 style="color:#ec4899">Unser Datum 🎀</h2>
+  <h1 style="color:#ec4899">07.04.2026</h1>
+  <p>Dieser Tag ist der schönste Tag meines Lebens.<br>Ich liebe dich sehr</p>
+
+  <p style="font-weight:bold;color:#ec4899;font-size:22px">Cem + Laura = ∞ ❤️</p>
+</div>
+
+</div>
+
+<script>
+function showDate(){
+  document.getElementById("date").style.display="block";
+  window.scrollTo(0,document.body.scrollHeight);
+}
+</script>
+
+</body>
+</html>
